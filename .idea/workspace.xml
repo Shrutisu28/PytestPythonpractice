@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="33269ecd-3a52-4195-b48f-2f91cd019657" name="Changes" comment="commit this file" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="6" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <excluded-from-favorite>
+      <branch-storage>
+        <map>
+          <entry type="REMOTE">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$" source="origin/master" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </excluded-from-favorite>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Shrutisu28&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Shrutisu28/PytestPython.git&quot;,
+    &quot;accountId&quot;: &quot;dc6dffae-269c-404a-aebb-07d17c201bbf&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3657024339834374" />
+      <entry key="MS500" value="3.38897222750746" />
+      <entry key="S2" value="5.622836912522552" />
+      <entry key="S5" value="6.391983981490592" />
+      <entry key="S10" value="6.685455544081793" />
+      <entry key="S30" value="6.89270749859524" />
+      <entry key="S60" value="6.946041526281028" />
+      <entry key="M2" value="6.972942214630051" />
+      <entry key="M5" value="6.992953967116986" />
+      <entry key="M10" value="7.260801855461803" />
+      <entry key="M15" value="8.210952015838673" />
+      <entry key="M30" value="14.967224732491466" />
+      <entry key="H1" value="38.85270421885335" />
+      <entry key="H2" value="92.9752499983018" />
+      <entry key="H4" value="175.90043529369504" />
+      <entry key="D1" value="349.7231299415067" />
+      <entry key="W1" value="399.7949041303276" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.467593413907559E-130" />
+      <entry key="S60" value="1.2114426993909194E-65" />
+      <entry key="M2" value="3.480578542988756E-33" />
+      <entry key="M5" value="1.0391207779487829E-13" />
+      <entry key="M10" value="3.243463606303834E-7" />
+      <entry key="M15" value="4.95050109242804E-5" />
+      <entry key="M30" value="0.01068093146829419" />
+      <entry key="H1" value="0.27906814118784934" />
+      <entry key="H2" value="1.9052920136258915" />
+      <entry key="H4" value="5.387914896414952" />
+      <entry key="D1" value="13.302953945245253" />
+      <entry key="W1" value="15.582391864047281" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3052657768922917" />
+      <entry key="MS500" value="3.3505505755334215" />
+      <entry key="S2" value="5.6063089217015705" />
+      <entry key="S5" value="6.384420476742033" />
+      <entry key="S10" value="6.681491853142167" />
+      <entry key="S30" value="6.891343405509469" />
+      <entry key="S60" value="6.945353962225608" />
+      <entry key="M2" value="6.972597040948061" />
+      <entry key="M5" value="6.992815428577731" />
+      <entry key="M10" value="7.260728308860048" />
+      <entry key="M15" value="8.210940468265745" />
+      <entry key="M30" value="14.977749756436445" />
+      <entry key="H1" value="39.13077478869764" />
+      <entry key="H2" value="94.87743407466172" />
+      <entry key="H4" value="181.28377398181993" />
+      <entry key="D1" value="363.02404516049194" />
+      <entry key="W1" value="415.3769488225762" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Ew8w7EwqrXHoagTlXbHkspo1iY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginPage.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginpage.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_coreLocators.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_firefoxBrowser.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_playwrightBasics.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in Myfirstscript1.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_PyTestValidation.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_playwrightBasics.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Myfirstscript1.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Latitude/PycharmProjects/PythonProject/PytestPython/playwrightdemo&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text">
+    <configuration name="Myfirstscript1" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/playwrightdemo" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/playwrightdemo/Myfirstscript1.py" />
+      <option name="PARAMETERS" value="--headed" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for playwrightdemo.Myfirstscript1.test_loginPage" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.Myfirstscript1.test_loginPage&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for playwrightdemo.Myfirstscript1.test_loginpage" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.Myfirstscript1.test_loginpage&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_UIvalidations1&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_childWindowHandle&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_get_element_text&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text" />
+        <item itemvalue="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1" />
+        <item itemvalue="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle" />
+        <item itemvalue="Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginPage" />
+        <item itemvalue="Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginpage" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="33269ecd-3a52-4195-b48f-2f91cd019657" name="Changes" comment="" />
+      <created>1781078507532</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781078507532</updated>
+      <workItem from="1781078508541" duration="3423000" />
+      <workItem from="1781257770415" duration="9735000" />
+      <workItem from="1781282994070" duration="800000" />
+      <workItem from="1781506899304" duration="14393000" />
+      <workItem from="1781592964789" duration="2577000" />
+      <workItem from="1781595587344" duration="3628000" />
+      <workItem from="1781602626525" duration="1019000" />
+      <workItem from="1781603659499" duration="2082000" />
+    </task>
+    <task id="LOCAL-00001" summary="commit this file">
+      <option name="closed" value="true" />
+      <created>1781603913155</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1781603913155</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="commit this file" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit this file" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PytestPython$.coverage" NAME=" Coverage Results" MODIFIED="1781603740170" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$Myfirstscript1.coverage" NAME="Myfirstscript1 Coverage Results" MODIFIED="1781261867525" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/playwrightdemo" />
+  </component>
+</project>
