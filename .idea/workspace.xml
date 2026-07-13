@@ -4,7 +4,23 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="33269ecd-3a52-4195-b48f-2f91cd019657" name="Changes" comment="commit this file" />
+    <list default="true" id="33269ecd-3a52-4195-b48f-2f91cd019657" name="Changes" comment="commit this file">
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/class.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_alerts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_demo2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_dropdown.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_iframe.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_mouse_hover.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_upload_download.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PytestPython.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PytestPython.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/playwrightdemo/test_UIvalidations1.py" beforeDir="false" afterPath="$PROJECT_DIR$/playwrightdemo/test_UIvalidations1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/playwrightdemo/test_demo1.py" beforeDir="false" afterPath="$PROJECT_DIR$/playwrightdemo/test_demo1.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,7 +33,7 @@
     </option>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="6" />
+    <option name="cachedIndexableFilesCount" value="23" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -40,9 +56,22 @@
         </map>
       </branch-storage>
     </excluded-from-favorite>
+    <favorite-branches>
+      <branch-storage>
+        <map>
+          <entry type="REMOTE">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$" source="origin/develop" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </favorite-branches>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="develop" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -66,61 +95,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3657024339834374" />
-      <entry key="MS500" value="3.38897222750746" />
-      <entry key="S2" value="5.622836912522552" />
-      <entry key="S5" value="6.391983981490592" />
-      <entry key="S10" value="6.685455544081793" />
-      <entry key="S30" value="6.89270749859524" />
-      <entry key="S60" value="6.946041526281028" />
-      <entry key="M2" value="6.972942214630051" />
-      <entry key="M5" value="6.992953967116986" />
-      <entry key="M10" value="7.260801855461803" />
-      <entry key="M15" value="8.210952015838673" />
-      <entry key="M30" value="14.967224732491466" />
-      <entry key="H1" value="38.85270421885335" />
-      <entry key="H2" value="92.9752499983018" />
-      <entry key="H4" value="175.90043529369504" />
-      <entry key="D1" value="349.7231299415067" />
-      <entry key="W1" value="399.7949041303276" />
+      <entry key="MS100" value="1.3833371013767073" />
+      <entry key="MS500" value="3.5107688726482067" />
+      <entry key="S2" value="7.387762520610781" />
+      <entry key="S5" value="10.052494855826614" />
+      <entry key="S10" value="11.373922247509052" />
+      <entry key="S30" value="13.958093142511911" />
+      <entry key="S60" value="20.63737928058354" />
+      <entry key="M2" value="32.58612366922902" />
+      <entry key="M5" value="52.964004577768016" />
+      <entry key="M10" value="71.49022937574718" />
+      <entry key="M15" value="83.39791100086475" />
+      <entry key="M30" value="104.17118938397323" />
+      <entry key="H1" value="132.74455207598703" />
+      <entry key="H2" value="192.1114760597712" />
+      <entry key="H4" value="309.6621855419557" />
+      <entry key="D1" value="808.6493229270452" />
+      <entry key="W1" value="1052.0764747125463" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="1.467593413907559E-130" />
-      <entry key="S60" value="1.2114426993909194E-65" />
-      <entry key="M2" value="3.480578542988756E-33" />
-      <entry key="M5" value="1.0391207779487829E-13" />
-      <entry key="M10" value="3.243463606303834E-7" />
-      <entry key="M15" value="4.95050109242804E-5" />
-      <entry key="M30" value="0.01068093146829419" />
-      <entry key="H1" value="0.27906814118784934" />
-      <entry key="H2" value="1.9052920136258915" />
-      <entry key="H4" value="5.387914896414952" />
-      <entry key="D1" value="13.302953945245253" />
-      <entry key="W1" value="15.582391864047281" />
+      <entry key="MS100" value="3.5E-323" />
+      <entry key="MS500" value="3.2340145457233974E-65" />
+      <entry key="S2" value="7.541113758718607E-17" />
+      <entry key="S5" value="3.556101897697174E-7" />
+      <entry key="S10" value="5.963307803774432E-4" />
+      <entry key="S30" value="0.08505757361215506" />
+      <entry key="S60" value="0.33233312211579386" />
+      <entry key="M2" value="0.8505460299385899" />
+      <entry key="M5" value="2.299240290661832" />
+      <entry key="M10" value="4.309525838317547" />
+      <entry key="M15" value="5.734820014488855" />
+      <entry key="M30" value="8.23869327105551" />
+      <entry key="H1" value="12.016108016546058" />
+      <entry key="H2" value="20.048109757977006" />
+      <entry key="H4" value="33.88516704668166" />
+      <entry key="D1" value="76.32768517127022" />
+      <entry key="W1" value="93.53774104447321" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3052657768922917" />
-      <entry key="MS500" value="3.3505505755334215" />
-      <entry key="S2" value="5.6063089217015705" />
-      <entry key="S5" value="6.384420476742033" />
-      <entry key="S10" value="6.681491853142167" />
-      <entry key="S30" value="6.891343405509469" />
-      <entry key="S60" value="6.945353962225608" />
-      <entry key="M2" value="6.972597040948061" />
-      <entry key="M5" value="6.992815428577731" />
-      <entry key="M10" value="7.260728308860048" />
-      <entry key="M15" value="8.210940468265745" />
-      <entry key="M30" value="14.977749756436445" />
-      <entry key="H1" value="39.13077478869764" />
-      <entry key="H2" value="94.87743407466172" />
-      <entry key="H4" value="181.28377398181993" />
-      <entry key="D1" value="363.02404516049194" />
-      <entry key="W1" value="415.3769488225762" />
+      <entry key="MS100" value="1.3542017957493646" />
+      <entry key="MS500" value="3.4940980029991233" />
+      <entry key="S2" value="7.3785284708018395" />
+      <entry key="S5" value="10.047399064975831" />
+      <entry key="S10" value="11.371575100309048" />
+      <entry key="S30" value="14.038625689860254" />
+      <entry key="S60" value="20.957773481902834" />
+      <entry key="M2" value="33.41396911359156" />
+      <entry key="M5" value="55.22868817311237" />
+      <entry key="M10" value="75.76450716681289" />
+      <entry key="M15" value="89.10107233671106" />
+      <entry key="M30" value="112.38686565468991" />
+      <entry key="H1" value="144.7428768889611" />
+      <entry key="H2" value="212.1434453466593" />
+      <entry key="H4" value="343.53282065302545" />
+      <entry key="D1" value="884.9707217690569" />
+      <entry key="W1" value="1145.6130602719882" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -146,22 +175,49 @@
     &quot;Python tests.Python tests in Myfirstscript1.py.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests in test_PyTestValidation.py.executor&quot;: &quot;Run&quot;,
     &quot;Python tests.Python tests in test_playwrightBasics.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_UIvalidations1.test_framehandling.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_alerts.test_alerts.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_alert.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_checkbox.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_dropdown.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_framehandling.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_hideshow.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_hover.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_radio.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_suggestion.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo2.test_downloading.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo2.test_draganddrop.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_demo2.test_uploading.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown1.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown2.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown3.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown4.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_iframe.test_iframe.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_mouse_hover.test_mouse_hover.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.pytest for playwrightdemo.test_upload_download.test_upload_download.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Demo1.executor&quot;: &quot;Run&quot;,
     &quot;Python.Myfirstscript1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.__init__ (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.__init__.executor&quot;: &quot;Run&quot;,
+    &quot;Python.class.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/login-automation&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Latitude/PycharmProjects/PythonProject/PytestPython/playwrightdemo&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Latitude/PycharmProjects/PythonProject/PytestPython&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;ml.llm.LLMConfigurable&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
@@ -170,9 +226,38 @@
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython" />
+      <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo" />
+    </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text">
-    <configuration name="Myfirstscript1" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+  <component name="RunManager" selected="Python tests.pytest for playwrightdemo.test_mouse_hover.test_mouse_hover">
+    <configuration name="__init__" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo\__init__.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_Myfirstscript1" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="PytestPython" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -188,8 +273,8 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/playwrightdemo/Myfirstscript1.py" />
-      <option name="PARAMETERS" value="--headed" />
+      <option name="SCRIPT_NAME" value="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo\test_Myfirstscript1.py" />
+      <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
       <option name="MODULE_MODE" value="false" />
@@ -197,7 +282,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for playwrightdemo.Myfirstscript1.test_loginPage" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="pytest for playwrightdemo.test_UIvalidations1.test_framehandling" type="tests" factoryName="py.test" nameIsGenerated="true">
       <module name="PytestPython" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -210,48 +295,33 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;playwrightdemo.Myfirstscript1.test_loginPage&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Python tests for playwrightdemo.Myfirstscript1.test_loginpage" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PytestPython" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;playwrightdemo.Myfirstscript1.test_loginpage&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PytestPython" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
       <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
-      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_UIvalidations1&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_framehandling&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="pytest for playwrightdemo.test_alerts.test_alerts" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_alerts.test_alerts&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_demo1.test_framehandling" type="tests" factoryName="py.test" nameIsGenerated="true">
       <module name="PytestPython" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -264,12 +334,14 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
       <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
-      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_childWindowHandle&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_demo1.test_framehandling&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="pytest for playwrightdemo.test_demo1.test_hideshow" type="tests" factoryName="py.test" nameIsGenerated="true">
       <module name="PytestPython" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -282,18 +354,193 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
       <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
-      <option name="_new_target" value="&quot;playwrightdemo.test_UIvalidations1.test_get_element_text&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_demo1.test_hideshow&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_demo1.test_suggestion" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_demo1.test_suggestion&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_demo2.test_downloading" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_demo2.test_downloading&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_dropdown.test_dropdown1" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_dropdown.test_dropdown1&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_dropdown.test_dropdown2" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_dropdown.test_dropdown2&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_dropdown.test_dropdown3" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_dropdown.test_dropdown3&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_dropdown.test_dropdown4" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_dropdown.test_dropdown4&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_iframe.test_iframe" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_iframe.test_iframe&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_mouse_hover.test_mouse_hover" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_mouse_hover.test_mouse_hover&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for playwrightdemo.test_upload_download.test_upload_download" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="PytestPython" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;--headed&quot;" />
+      <option name="_new_target" value="&quot;playwrightdemo.test_upload_download.test_upload_download&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text" />
-        <item itemvalue="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1" />
-        <item itemvalue="Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle" />
-        <item itemvalue="Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginPage" />
-        <item itemvalue="Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginpage" />
+        <item itemvalue="Python tests.pytest for playwrightdemo.test_mouse_hover.test_mouse_hover" />
+        <item itemvalue="Python tests.pytest for playwrightdemo.test_upload_download.test_upload_download" />
+        <item itemvalue="Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown4" />
+        <item itemvalue="Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown2" />
+        <item itemvalue="Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown1" />
       </list>
     </recent_temporary>
   </component>
@@ -319,6 +566,14 @@
       <workItem from="1781595587344" duration="3628000" />
       <workItem from="1781602626525" duration="1019000" />
       <workItem from="1781603659499" duration="2082000" />
+      <workItem from="1781607840367" duration="2963000" />
+      <workItem from="1781612931208" duration="641000" />
+      <workItem from="1781679986378" duration="12187000" />
+      <workItem from="1781765607060" duration="14629000" />
+      <workItem from="1781850578515" duration="4382000" />
+      <workItem from="1781943497485" duration="112000" />
+      <workItem from="1781959233227" duration="42000" />
+      <workItem from="1782976026388" duration="12000" />
     </task>
     <task id="LOCAL-00001" summary="commit this file">
       <option name="closed" value="true" />
@@ -328,7 +583,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781603913155</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="commit this file">
+      <option name="closed" value="true" />
+      <created>1781609260217</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781609260217</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -338,8 +601,33 @@
     <MESSAGE value="commit this file" />
     <option name="LAST_COMMIT_MESSAGE" value="commit this file" />
   </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/playwrightdemo/test_demo1.py</url>
+          <line>33</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/PytestPython$.coverage" NAME=" Coverage Results" MODIFIED="1781603740170" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PytestPython$Myfirstscript1.coverage" NAME="Myfirstscript1 Coverage Results" MODIFIED="1781261867525" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/playwrightdemo" />
+    <SUITE FILE_PATH="coverage/PytestPython$class.coverage" NAME="class Coverage Results" MODIFIED="1781868292633" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1781866574104" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo2_test_uploading.coverage" NAME="pytest for playwrightdemo.test_demo2.test_uploading Coverage Results" MODIFIED="1781786906719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$Demo1.coverage" NAME="Demo1 Coverage Results" MODIFIED="1781681397607" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/playwrightdemo" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo1_test_checkbox.coverage" NAME="pytest for playwrightdemo.test_demo1.test_checkbox Coverage Results" MODIFIED="1781690049255" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$.coverage" NAME=" Coverage Results" MODIFIED="1781680953543" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$Myfirstscript1.coverage" NAME="Myfirstscript1 Coverage Results" MODIFIED="1781681806614" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/playwrightdemo" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo2_test_draganddrop.coverage" NAME="pytest for playwrightdemo.test_demo2.test_draganddrop Coverage Results" MODIFIED="1781785221185" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo1_test_dropdown.coverage" NAME="pytest for playwrightdemo.test_demo1.test_dropdown Coverage Results" MODIFIED="1781689191727" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo1_test_hover.coverage" NAME="pytest for playwrightdemo.test_demo1.test_hideshow Coverage Results" MODIFIED="1781770488449" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo1_test_suggestion.coverage" NAME="pytest for playwrightdemo.test_demo1.test_suggestion Coverage Results" MODIFIED="1781685415075" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo1_test_alert.coverage" NAME="pytest for playwrightdemo.test_demo1.test_alert Coverage Results" MODIFIED="1781772731425" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo2_test_downloading.coverage" NAME="pytest for playwrightdemo.test_demo2.test_downloading Coverage Results" MODIFIED="1781786248773" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$__init____1_.coverage" NAME="__init__ Coverage Results" MODIFIED="1781867882639" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/playwrightdemo" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_UIvalidations1_test_framehandling.coverage" NAME="pytest for playwrightdemo.test_UIvalidations1.test_framehandling Coverage Results" MODIFIED="1781681386454" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PytestPython$pytest_for_playwrightdemo_test_demo1_test_framehandling.coverage" NAME="pytest for playwrightdemo.test_demo1.test_framehandling Coverage Results" MODIFIED="1781682125172" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
