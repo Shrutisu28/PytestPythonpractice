@@ -5,21 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="33269ecd-3a52-4195-b48f-2f91cd019657" name="Changes" comment="commit this file">
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/class.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_alerts.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_demo2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_dropdown.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_iframe.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_mouse_hover.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playwrightdemo/test_upload_download.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/PytestPython.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PytestPython.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore/downloads/report.xlsx" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playwrightdemo/test_UIvalidations1.py" beforeDir="false" afterPath="$PROJECT_DIR$/playwrightdemo/test_UIvalidations1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playwrightdemo/test_demo1.py" beforeDir="false" afterPath="$PROJECT_DIR$/playwrightdemo/test_demo1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -95,61 +83,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3833371013767073" />
-      <entry key="MS500" value="3.5107688726482067" />
-      <entry key="S2" value="7.387762520610781" />
-      <entry key="S5" value="10.052494855826614" />
-      <entry key="S10" value="11.373922247509052" />
-      <entry key="S30" value="13.958093142511911" />
-      <entry key="S60" value="20.63737928058354" />
-      <entry key="M2" value="32.58612366922902" />
-      <entry key="M5" value="52.964004577768016" />
-      <entry key="M10" value="71.49022937574718" />
-      <entry key="M15" value="83.39791100086475" />
-      <entry key="M30" value="104.17118938397323" />
-      <entry key="H1" value="132.74455207598703" />
-      <entry key="H2" value="192.1114760597712" />
-      <entry key="H4" value="309.6621855419557" />
-      <entry key="D1" value="808.6493229270452" />
-      <entry key="W1" value="1052.0764747125463" />
+      <entry key="MS100" value="1.180547957761044" />
+      <entry key="MS500" value="2.010795990094911" />
+      <entry key="S2" value="2.659069374587319" />
+      <entry key="S5" value="2.8534355199366157" />
+      <entry key="S10" value="2.925067194655498" />
+      <entry key="S30" value="3.6235263510150335" />
+      <entry key="S60" value="8.965834222247068" />
+      <entry key="M2" value="24.300903050705404" />
+      <entry key="M5" value="57.40443916815552" />
+      <entry key="M10" value="86.1417208849754" />
+      <entry key="M15" value="103.05926661765933" />
+      <entry key="M30" value="130.4694066453409" />
+      <entry key="H1" value="163.10286107869524" />
+      <entry key="H2" value="224.5156073988641" />
+      <entry key="H4" value="343.1172109920326" />
+      <entry key="D1" value="844.1782128926869" />
+      <entry key="W1" value="1088.8049426803632" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.5E-323" />
-      <entry key="MS500" value="3.2340145457233974E-65" />
-      <entry key="S2" value="7.541113758718607E-17" />
-      <entry key="S5" value="3.556101897697174E-7" />
-      <entry key="S10" value="5.963307803774432E-4" />
-      <entry key="S30" value="0.08505757361215506" />
-      <entry key="S60" value="0.33233312211579386" />
-      <entry key="M2" value="0.8505460299385899" />
-      <entry key="M5" value="2.299240290661832" />
-      <entry key="M10" value="4.309525838317547" />
-      <entry key="M15" value="5.734820014488855" />
-      <entry key="M30" value="8.23869327105551" />
-      <entry key="H1" value="12.016108016546058" />
-      <entry key="H2" value="20.048109757977006" />
-      <entry key="H4" value="33.88516704668166" />
-      <entry key="D1" value="76.32768517127022" />
-      <entry key="W1" value="93.53774104447321" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.4772166143682164E-99" />
+      <entry key="S2" value="1.960473814329745E-25" />
+      <entry key="S5" value="1.309014382915351E-10" />
+      <entry key="S10" value="1.1441364344080021E-5" />
+      <entry key="S30" value="0.023067431039249704" />
+      <entry key="S60" value="0.1764472334950469" />
+      <entry key="M2" value="0.6268772653701907" />
+      <entry key="M5" value="2.069136952838542" />
+      <entry key="M10" value="4.171732002038747" />
+      <entry key="M15" value="5.724286433586625" />
+      <entry key="M30" value="8.509822469861437" />
+      <entry key="H1" value="12.48785497729196" />
+      <entry key="H2" value="20.613326138542945" />
+      <entry key="H4" value="34.52124214279718" />
+      <entry key="D1" value="77.19210894860788" />
+      <entry key="W1" value="94.51403053465258" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3542017957493646" />
-      <entry key="MS500" value="3.4940980029991233" />
-      <entry key="S2" value="7.3785284708018395" />
-      <entry key="S5" value="10.047399064975831" />
-      <entry key="S10" value="11.371575100309048" />
-      <entry key="S30" value="14.038625689860254" />
-      <entry key="S60" value="20.957773481902834" />
-      <entry key="M2" value="33.41396911359156" />
-      <entry key="M5" value="55.22868817311237" />
-      <entry key="M10" value="75.76450716681289" />
-      <entry key="M15" value="89.10107233671106" />
-      <entry key="M30" value="112.38686565468991" />
-      <entry key="H1" value="144.7428768889611" />
-      <entry key="H2" value="212.1434453466593" />
-      <entry key="H4" value="343.53282065302545" />
-      <entry key="D1" value="884.9707217690569" />
-      <entry key="W1" value="1145.6130602719882" />
+      <entry key="MS100" value="1.1562526321059605" />
+      <entry key="MS500" value="2.002450690259343" />
+      <entry key="S2" value="2.6563061216821042" />
+      <entry key="S5" value="2.852249056283093" />
+      <entry key="S10" value="2.924468408203309" />
+      <entry key="S30" value="3.6449917812346624" />
+      <entry key="S60" value="9.136648238814402" />
+      <entry key="M2" value="24.915396814975363" />
+      <entry key="M5" value="59.44853194050889" />
+      <entry key="M10" value="90.28353991589638" />
+      <entry key="M15" value="108.75500036860672" />
+      <entry key="M30" value="138.95710935981734" />
+      <entry key="H1" value="175.57316905559694" />
+      <entry key="H2" value="245.11287672311224" />
+      <entry key="H4" value="377.6239460073796" />
+      <entry key="D1" value="921.3640251136703" />
+      <entry key="W1" value="1183.3178149519465" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -161,72 +149,73 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginPage.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginpage.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_coreLocators.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_firefoxBrowser.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_playwrightBasics.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in Myfirstscript1.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_PyTestValidation.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_playwrightBasics.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_UIvalidations1.test_framehandling.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_alerts.test_alerts.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_alert.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_checkbox.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_dropdown.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_framehandling.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_hideshow.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_hover.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_radio.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo1.test_suggestion.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo2.test_downloading.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo2.test_draganddrop.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_demo2.test_uploading.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown1.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown2.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown3.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown4.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_iframe.test_iframe.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_mouse_hover.test_mouse_hover.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.pytest for playwrightdemo.test_upload_download.test_upload_download.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Demo1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Myfirstscript1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.__init__ (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.__init__.executor&quot;: &quot;Run&quot;,
-    &quot;Python.class.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/login-automation&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Latitude/PycharmProjects/PythonProject/PytestPython&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;ml.llm.LLMConfigurable&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginPage.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.Myfirstscript1.test_loginpage.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_UIvalidations1.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_childWindowHandle.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.test_UIvalidations1.test_get_element_text.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_coreLocators.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_firefoxBrowser.executor": "Run",
+    "Python tests.Python tests for playwrightdemo.test_playwrightBasics.test_playwrightBasics.executor": "Run",
+    "Python tests.Python tests in Myfirstscript1.py.executor": "Run",
+    "Python tests.Python tests in test_PyTestValidation.py.executor": "Run",
+    "Python tests.Python tests in test_playwrightBasics.py.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_UIvalidations1.test_framehandling.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_alerts.test_alerts.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_alert.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_checkbox.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_dropdown.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_framehandling.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_hideshow.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_hover.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_radio.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo1.test_suggestion.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo2.test_downloading.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo2.test_draganddrop.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_demo2.test_uploading.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown1.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown2.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown3.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_dropdown.test_dropdown4.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_iframe.test_iframe.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_mouse_hover.test_mouse_hover.executor": "Run",
+    "Python tests.pytest for playwrightdemo.test_upload_download.test_upload_download.executor": "Run",
+    "Python.Demo1.executor": "Run",
+    "Python.Myfirstscript1.executor": "Run",
+    "Python.__init__ (1).executor": "Run",
+    "Python.__init__.executor": "Run",
+    "Python.class.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/Latitude/PycharmProjects/PythonProject/PytestPython",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "ml.llm.LLMConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\.gitignore" />
       <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython" />
       <recent name="C:\Users\Latitude\PycharmProjects\PythonProject\PytestPython\playwrightdemo" />
     </key>
